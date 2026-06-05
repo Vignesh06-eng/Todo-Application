@@ -1,0 +1,14 @@
+[
+    {
+        "task": "study python",
+        "status": "Completed"
+    },
+    {
+        "task": "Read Books",
+        "status": "Completed"
+    },
+    {
+        "task": "Do Exercise",
+        "status": "Completed"
+    }
+]
